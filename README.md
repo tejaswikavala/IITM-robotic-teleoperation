@@ -2,7 +2,6 @@
 
 **Research Internship | Indian Institute of Technology Madras (IIT Madras)**  
 **Programme:** ANRF PAIR Project  
-**Duration:** 15 December 2025 – 10 January 2026  
 **Supervisor:** Dr. Anuj Kumar Tiwari
 
 ---
