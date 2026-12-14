@@ -87,27 +87,39 @@ Python scripts were used to process the logged data and generate visualizations 
 
 ## 7. Results and Visualization
 
-The recorded Cartesian position data was analysed using graphical representations.
+### 7.1 Geomagic Touch Device
 
-### X Position vs Sample Index
+The Geomagic Touch device was used to capture Cartesian position data during stylus movement.
 
-Shows the variation of the X-axis position during stylus movement.
+![Geomagic Touch Device](images/geomagic-touch.jpeg)
 
-### Y Position vs Sample Index
+### 7.2 Doosan Collaborative Robot
 
-Shows the variation of the Y-axis position during stylus movement.
+The Doosan collaborative robot was used as the robotic system for studying haptic-based teleoperation.
 
-### Z Position vs Sample Index
+![Doosan Collaborative Robot](images/doosan-robot.jpeg)
 
-Shows the variation of the Z-axis position during stylus movement.
+### 7.3 Cartesian Position Analysis
 
-### 3D Trajectory Visualization
+The recorded X, Y and Z position values were visualized against the sample index.
 
-A three-dimensional trajectory was generated using the recorded X, Y and Z coordinates.
+**X Position vs Sample Index**
 
-The trajectory represents the spatial path followed by the haptic device stylus during teleoperation.
+![X Position](images/x-position.jpeg)
 
-The plots demonstrated continuous position capture and provided a visual understanding of the device's motion.
+**Y Position vs Sample Index**
+
+![Y Position](images/y-position.jpeg)
+
+**Z Position vs Sample Index**
+
+![Z Position](images/z-position.jpeg)
+
+### 7.4 3D Trajectory Visualization
+
+The three-dimensional trajectory represents the spatial movement of the Geomagic Touch stylus using the recorded Cartesian coordinates.
+
+![3D Trajectory](images/3d-trajectory.jpeg)
 
 ## 8. Challenges Faced
 
